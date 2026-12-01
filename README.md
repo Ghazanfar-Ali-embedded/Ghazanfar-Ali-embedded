@@ -1,16 +1,4 @@
-## Hi there 👋
-
-<!--
-**Ghazanfar-Ali-embedded/Ghazanfar-Ali-embedded** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...# Hi, I'm Ghazanfar Ali 👋
+# Hi, I'm Ghazanfar Ali 👋
 
 ### Embedded Systems Engineer | Firmware Developer | STM32
 
